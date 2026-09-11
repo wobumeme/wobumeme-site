@@ -1,0 +1,377 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>WOBU | $WOBU on Solana</title>
+
+  <meta name="description"
+        content="WOBU is a weird little creature born when AI tried to understand humans. The official home of $WOBU on Solana.">
+
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: Arial, Helvetica, sans-serif;
+      background:
+        radial-gradient(circle at 50% 0%, #3a1760 0%, #160c25 35%, #09070d 70%);
+      color: #ffffff;
+      line-height: 1.6;
+      min-height: 100vh;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    .container {
+      width: min(1100px, 90%);
+      margin: auto;
+    }
+
+    nav {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 24px 0;
+    }
+
+    .logo {
+      font-size: 1.7rem;
+      font-weight: 900;
+      letter-spacing: 2px;
+    }
+
+    .ticker {
+      color: #c49aff;
+      font-weight: 700;
+    }
+
+    .hero {
+      min-height: 75vh;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      padding: 70px 0 90px;
+    }
+
+    .creature {
+      width: 190px;
+      height: 190px;
+      border-radius: 50%;
+      background: linear-gradient(145deg, #b35cff, #6730b8);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 5rem;
+      margin-bottom: 32px;
+      box-shadow:
+        0 0 50px rgba(169, 91, 255, .45),
+        0 0 100px rgba(126, 55, 211, .25);
+    }
+
+    h1 {
+      font-size: clamp(3.8rem, 12vw, 8rem);
+      line-height: .9;
+      letter-spacing: -4px;
+      font-weight: 1000;
+    }
+
+    .hero-tag {
+      margin-top: 22px;
+      color: #d5b9ff;
+      font-size: 1.15rem;
+      font-weight: 700;
+    }
+
+    .hero-text {
+      max-width: 670px;
+      margin: 18px auto 0;
+      color: #c8c3ce;
+      font-size: 1.05rem;
+    }
+
+    .buttons {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 12px;
+      margin-top: 32px;
+    }
+
+    .btn {
+      border: 1px solid #7248a5;
+      border-radius: 999px;
+      padding: 13px 24px;
+      font-weight: 800;
+      transition: .2s;
+    }
+
+    .btn:hover {
+      transform: translateY(-2px);
+      background: #7e42c5;
+    }
+
+    .primary {
+      background: #8d4bd6;
+      border-color: #8d4bd6;
+    }
+
+    section {
+      padding: 80px 0;
+    }
+
+    h2 {
+      font-size: clamp(2rem, 6vw, 3.3rem);
+      margin-bottom: 18px;
+    }
+
+    .lead {
+      color: #aaa3b3;
+      max-width: 760px;
+      font-size: 1.08rem;
+    }
+
+    .cards {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 18px;
+      margin-top: 35px;
+    }
+
+    .card {
+      background: rgba(255,255,255,.045);
+      border: 1px solid rgba(255,255,255,.1);
+      border-radius: 20px;
+      padding: 27px;
+    }
+
+    .card small {
+      color: #9d8baa;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+    }
+
+    .card strong {
+      display: block;
+      margin-top: 7px;
+      font-size: 1.35rem;
+    }
+
+    .story {
+      background: rgba(121, 65, 173, .08);
+      border-top: 1px solid rgba(255,255,255,.07);
+      border-bottom: 1px solid rgba(255,255,255,.07);
+    }
+
+    .quote {
+      max-width: 850px;
+      font-size: clamp(1.7rem, 5vw, 3rem);
+      line-height: 1.25;
+      font-weight: 900;
+    }
+
+    .soon {
+      display: inline-block;
+      margin-top: 28px;
+      padding: 9px 15px;
+      border-radius: 999px;
+      background: rgba(182, 111, 255, .12);
+      color: #d4adff;
+      border: 1px solid rgba(182,111,255,.35);
+      font-size: .9rem;
+      font-weight: 800;
+    }
+
+    footer {
+      border-top: 1px solid rgba(255,255,255,.09);
+      padding: 45px 0 60px;
+      color: #8f8997;
+      font-size: .9rem;
+    }
+
+    .disclaimer {
+      margin-top: 18px;
+      max-width: 800px;
+      font-size: .78rem;
+      color: #716b79;
+    }
+
+    @media (max-width: 700px) {
+      .cards {
+        grid-template-columns: 1fr;
+      }
+
+      h1 {
+        letter-spacing: -2px;
+      }
+
+      .creature {
+        width: 145px;
+        height: 145px;
+        font-size: 4rem;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <div class="container">
+    <nav>
+      <div class="logo">WOBU</div>
+      <div class="ticker">$WOBU · SOLANA</div>
+    </nav>
+
+    <main class="hero">
+
+      <div class="creature">👾</div>
+
+      <h1>WOBU</h1>
+
+      <div class="hero-tag">
+        AI tried to understand humans. It made WOBU.
+      </div>
+
+      <p class="hero-text">
+        WOBU is a weird little creature born when AI tried to understand humans.
+        No promises. No roadmap to the moon.
+        We don't know what we're doing. We're just WOBUing.
+      </p>
+
+      <div class="buttons">
+        <a class="btn primary" href="#about">Meet WOBU</a>
+        <a class="btn" href="#token">Token</a>
+      </div>
+
+    </main>
+  </div>
+
+  <section id="about" class="story">
+    <div class="container">
+
+      <h2>What is WOBU?</h2>
+
+      <p class="quote">
+        A strange little mistake from the machine.
+        Somehow, it stayed.
+      </p>
+
+      <p class="lead" style="margin-top:25px;">
+        WOBU doesn't have all the answers.
+        WOBU just wobbles through the internet with everyone else.
+        That's the point.
+      </p>
+
+    </div>
+  </section>
+
+  <section id="token">
+    <div class="container">
+
+      <h2>$WOBU</h2>
+
+      <p class="lead">
+        A community meme token built on Solana.
+        Designed around simplicity, transparency and the WOBU character.
+      </p>
+
+      <div class="cards">
+
+        <div class="card">
+          <small>Network</small>
+          <strong>Solana</strong>
+        </div>
+
+        <div class="card">
+          <small>Token</small>
+          <strong>WOBU</strong>
+        </div>
+
+        <div class="card">
+          <small>Ticker</small>
+          <strong>$WOBU</strong>
+        </div>
+
+        <div class="card">
+          <small>Total Supply</small>
+          <strong>1,000,000,000</strong>
+        </div>
+
+        <div class="card">
+          <small>Presale</small>
+          <strong>None</strong>
+        </div>
+
+        <div class="card">
+          <small>Status</small>
+          <strong>Pre-Launch</strong>
+        </div>
+
+      </div>
+
+      <span class="soon">
+        CONTRACT ADDRESS — COMING AFTER LAUNCH
+      </span>
+
+    </div>
+  </section>
+
+  <section>
+    <div class="container">
+
+      <h2>Stay WOBU.</h2>
+
+      <p class="lead">
+        Wobble together. Don't panic. Just WOBU.
+      </p>
+
+      <div class="buttons" style="justify-content:flex-start;">
+        <a class="btn"
+           href="https://x.com/wobumeme"
+           target="_blank"
+           rel="noopener noreferrer">X / Twitter</a>
+
+        <a class="btn"
+           href="https://t.me/wobumeme"
+           target="_blank"
+           rel="noopener noreferrer">Telegram</a>
+      </div>
+
+    </div>
+  </section>
+
+  <footer>
+    <div class="container">
+
+      <strong>WOBU · $WOBU</strong>
+
+      <p class="disclaimer">
+        WOBU is a meme token and entertainment project.
+        Cryptocurrency involves substantial risk and volatility.
+        Nothing on this website constitutes financial, investment,
+        legal or tax advice. There are no guarantees of value,
+        returns or future performance. Always do your own research.
+      </p>
+
+      <p style="margin-top:20px;">
+        © 2026 WOBU
+      </p>
+
+    </div>
+  </footer>
+
+</body>
+</html>
